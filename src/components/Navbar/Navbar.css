@@ -1,0 +1,53 @@
+/* Navbar.css */
+.navbar {
+  display: flex;
+  justify-content: flex-end;
+  padding: 10px;
+  color: white;
+  padding-top: 30px;
+
+}
+
+.navbar ul {
+  display: flex;
+  gap: 10px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  /* text-shadow: 
+  5px 5px 15px rgba(0, 0, 0, 0.4),
+  2px 2px 5px rgba(0, 0, 0, 0.2);  */
+
+
+
+}
+
+.navbar a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+/* .navbar a:hover {
+  background: rgba(255, 255, 255, 0.15);
+} */
+
+.navbar a::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background: white;
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.navbar a:hover::after {
+  width: 80%;
+}
