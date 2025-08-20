@@ -1,4 +1,4 @@
-import React from 'react'
+import { useRef } from 'react';
 import search_icon from '../../assets/search.png'
 //import { allIcons } from './allIcons';
 

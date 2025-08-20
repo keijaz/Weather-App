@@ -2,6 +2,67 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 
 
+
+:root{
+  --primary-background-colour: linear-gradient(to bottom, #659999, #f4791f);
+  --primary-gradient-light: #659999;
+  --primary-gradient-dark: #f4791f;
+  --primary-white: #fff;
+  --primary-black: #000000;
+}
+
+
+[data-theme='purple']{
+  --primary-background-colour: linear-gradient(to bottom, #a991d9, #4b19c0);
+  --primary-gradient-light: #a991d9;
+  --primary-gradient-dark: #4b19c0;
+  --primary-white: #fff;
+  --primary-black: #000000;
+}
+
+
+[data-theme='blue']{
+  --primary-background-colour: linear-gradient(to bottom, #00d2ff, #928DAB);
+  --primary-gradient-light: #00d2ff;
+  --primary-gradient-dark: #928DAB;
+  --primary-white: #fff;
+  --primary-black: #000000;
+}
+
+[data-theme='orange']{
+  --primary-background-colour: linear-gradient(to bottom, #659999, #f4791f);
+  --primary-gradient-light: #659999;
+  --primary-gradient-dark: #f4791f;
+  --primary-white: #fff;
+  --primary-black: #000000;
+}
+
+/* greenish colour */
+/* [data-theme='green']{
+  --primary-background-colour: linear-gradient(to bottom, #86fde8, #acb6e5);
+  --primary-gradient-light: #86fde8;
+  --primary-gradient-dark: #acb6e5;
+  --primary-black: #fff;
+  --primary-white: #000000;
+} */
+
+
+[data-theme='red']{
+  --primary-background-colour: linear-gradient(to bottom, #c31432, #240b36);
+  --primary-gradient-light: #c31432;
+  --primary-gradient-dark: #240b36;
+  --primary-white: #fff;
+  --primary-black: #000000;
+}
+
+[data-theme='yellow']{
+  --primary-background-colour: linear-gradient(to bottom, #f5af19, #f12711);
+  --primary-gradient-light: #f5af19;
+  --primary-gradient-dark: #f12711;
+  --primary-white: #fff;
+  --primary-black: #000000;
+}
+
 *{
   margin: 0;
   padding: 0;
@@ -13,5 +74,362 @@
   min-height: 100vh;
   display: grid;
   grid-template-rows: auto 1fr;
-  background: linear-gradient(to bottom, #a991d9, #4b19c0);
+  background-image: var(--primary-background-colour);
+  padding: 20px;
+  overflow: auto;
+}
+
+.theme-option {
+  height: 25px;
+  width: 25px;
+  border: 0.5px solid;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.theme-options{
+  display: flex;
+  /* flex-direction: column; */
+  gap: 10px;
+
+}
+
+#theme-blue{
+  /* background-image: linear-gradient(to bottom, #00d2ff, #928DAB); */
+  background-color: #00d2ff;
+  border-color: var(--primary-white);
+
+}
+
+#theme-purple{
+  /* background-image: linear-gradient(to bottom, #a991d9, #4b19c0); */
+  background-color: #a991d9;
+  border-color: var(--primary-white);
+
+}
+
+#theme-orange{
+  /* background-image: linear-gradient(to bottom, #659999, #f4791f); */
+  background-color: #f4791f;
+  border-color: var(--primary-white);
+
+}
+
+/* #theme-green{
+  background-color: #86fde8; 
+  border-color: var(--primary-white);
+} */
+
+#theme-red{
+  /* background-image: linear-gradient(to bottom, #c31432, #240b36); */
+  background-color: #c31432; 
+  border-color: var(--primary-white);
+}
+
+#theme-yellow{
+  /* background-image: linear-gradient(to bottom, #f5af19, #f12711); */
+  background-color: #f5af19; 
+  border-color: var(--primary-white);
+}
+
+/* .settings {
+  font-size: 2.5rem;        
+  font-weight: 700;        
+  color: var(--primary-white);          
+  margin-bottom: 0;   
+  text-align: center;     
+  letter-spacing: -0.5px;   
+} */
+
+.change-theme {
+  font-size: 1.5rem;       
+  font-weight: 600;         
+  color: var(--primary-white);         
+  margin-bottom: 10px;      
+  padding-bottom: 10px;   
+
+}
+
+/* Weather =========================================*/
+
+.weather {
+  place-self: center; 
+  padding: 40px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 7px 7px 20px 5px rgba(0, 0, 0, 0.3);
+  justify-content: center;
+  position: relative; /* Needed for pseudo-element */
+  overflow: hidden; /* Ensures rounded corners work */
+
+}
+
+.weather::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: linear-gradient(45deg, #2f4680, #500ae4);
+  opacity: 0.9; /* Adjust transparency here */
+  z-index: -1;
+  border-radius: 10px;
+
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    
+}
+
+.search-bar input{
+    height: 50px;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    padding-left: 25px; 
+    color: black;
+    background: white;; 
+    font-size: 18px;
+    width: 300px;
+    box-shadow: 7px 7px 20px 5px rgba(0, 0, 0, 0.3);
+}
+
+.search-bar img{ 
+    width: 50px; 
+    padding: 15px;
+    border-radius: 50%; 
+    background: white;;
+    cursor: pointer;
+    box-shadow: 7px 7px 20px 5px rgba(0, 0, 0, 0.3);
+}
+
+
+.weather-icon{
+    width: 200px;
+    margin: 20px;
+    margin-top: 50px;
+}
+
+.temperature{
+    color: var(--primary-white);
+    font-size: 80px;
+    line-height: 1;
+
+} 
+
+.location{
+    color: var(--primary-white);    
+    font-size: 40px;
+
+}
+
+.saved-city{
+    color: var(--primary-white);    
+    font-size: 30px;
+    padding-bottom: 20px;
+    font-weight: 500;
+    /* align-self: center;
+    flex: auto; */
+    place-self: center; 
+
+}
+
+/* humidity and wind speed info */
+.weather-data{ 
+    width: 100%; 
+    margin-top: 40px; 
+    color: var(--primary-white);
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+
+.weather-data .col{ 
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 22px;
+    padding: 15px;
+}
+
+
+.weather-data .col span{ 
+    display: block;
+    font-size: 16px;
+    
+}
+
+.weather-data .col img{
+width: 26px;
+margin-top: 10px;
+
+}
+/* Save Button ====================== */
+
+.button {
+  /* Basic Button Styles */
+  padding: 10px 40px;
+  border: none;
+  border-radius: 25px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: var(--primary-gradient-light);
+  color: var(--primary-white);;
+  box-shadow: 7px 7px 20px 5px rgba(0, 0, 0, 0.3);
+  margin-top: 20px;
+  /* align-self: center; */
+}
+
+.button:hover {
+  /* Hover Effects */
+  transform: translateY(-2px);
+  box-shadow: 7px 7px 20px 5px rgba(0, 0, 0, 0.3);
+  background: var(--primary-white);
+  color: var(--primary-gradient-dark);
+}
+
+.loading {
+  font-size: 20px;       
+  /* font-weight: 600;          */
+  color: var(--primary-white);         
+  /* margin-bottom: 10px;       */
+  padding-top: 30px;   
+
+}
+
+/* .button:active {
+  transform: translateY(0);
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  background: #ccc;
+} */
+
+/* NavBar =========================================*/
+
+/* Navbar.css */
+/* 
+.navbar {
+  display: flex;
+  justify-content: flex-end;
+  padding: 10px;
+  color: var(--primary-white);
+  padding-top: 0;
+  font-size: 30px;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 10px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+}
+
+.navbar li.active {
+  background-color: aliceblue;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: var(--primary-white);
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.navbar a::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background: var(--primary-white);
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.navbar a:hover::after {
+  width: 80%;
+} */
+
+/* Navbar.css */
+.navbar {
+  display: flex;
+  justify-content: flex-end;
+  padding: 10px;
+  color: var(--primary-white);
+  padding-top: 0;
+  font-size: 30px;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 10px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: var(--primary-white);
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+/* PERMANENT UNDERLINE FOR ACTIVE PAGE */
+.navbar a.active::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 80% !important; /* Force full width */
+  height: 3px;
+  background: var(--primary-white);
+  transform: translateX(-50%);
+  /* Remove transition for constant state */
+}
+
+/* Hover effect for non-active links */
+.navbar a::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background: var(--primary-white);
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.navbar a:hover::after {
+  width: 80%;
+}
+
+/* Optional: Style the active link differently */
+.navbar a.active {
+  font-weight: 600;
+  /* background: rgba(255, 255, 255, 0.1); */
 }

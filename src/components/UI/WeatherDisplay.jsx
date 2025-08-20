@@ -7,8 +7,9 @@ export default function WeatherDisplay({temperature, location, humidity, windSpe
   return (
     <>
     <img src={icons} alt='' className='weather-icon'/>
-      <p className='temperature'>{temperature}°C</p>
-        <p className='location'>{location}</p>
+      <p className='temperature'>{temperature}˚C</p>
+        <p className='location'> ݁₊ ⊹ {location}  ݁₊ ⊹</p>
+        {/* <p className='location'>⊹₊ ⋆{location}⊹₊ ⋆</p> */}
         <div className="weather-data">
             <div className="col">
                 <img src={humidity_icon} alt='pic'/>
@@ -26,3 +27,4 @@ export default function WeatherDisplay({temperature, location, humidity, windSpe
     </>
   )
 }
+

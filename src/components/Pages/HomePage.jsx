@@ -3,8 +3,12 @@ import SearchBar from '../UI/SearchBar'
 import WeatherDisplay from '../UI/WeatherDisplay'
 import useWeather from '../WeatherInfo';
 
+
 export default function HomePage( ) {
-  const { weatherData, loading, error, search, inputRef } = useWeather();
+  const { weatherData, search, inputRef, loading } = useWeather();
+
+  // const [searchQyery, setSearchQuery] = useState(null)
+
   return (
     <div className='weather'>
 
@@ -13,8 +17,8 @@ export default function HomePage( ) {
           search={search}
       />
 
-      {loading && <p>Loading...</p>}
-      {error && <p>Error: {error}</p>}
+      {loading && <p className='loading' >. ݁₊ ⊹ . ݁˖ . ݁Loading. ݁₊ ⊹ . ݁˖ . ݁</p>}
+      {/* {error && <p>Error: {error}</p>} */}
 
       {weatherData && (
       <WeatherDisplay 
@@ -25,6 +29,8 @@ export default function HomePage( ) {
           icons = {weatherData.icons}
       />
       )}
+
+
     
     </div>
 
