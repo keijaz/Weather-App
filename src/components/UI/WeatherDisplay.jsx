@@ -4,7 +4,7 @@ import humidity_icon from '../../assets/humidity.png'
 import clear_icon from '../../assets/clear.png'
 import { allIcons } from './allIcons';
 import { useLocation } from 'react-router-dom';
-import saveCity from '../saveCity'
+import saveCity from '../CustomHooks/saveCity'
 import Button from './Button';
 
 export default function WeatherDisplay({name}) {

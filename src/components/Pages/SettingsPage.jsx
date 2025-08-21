@@ -5,8 +5,7 @@ import Button from '../UI/Button'
 export default function settings() {
   return (
     <div className='weather'>
-      {/* <h1 className='settings'>Settings</h1> */}
-      <h2 className='change-theme'>Change theme</h2>
+      <div className='change-theme'>Change theme</div>
 
       <div className='theme-options'>
         <ThemeOption theme="blue"/>
@@ -14,20 +13,17 @@ export default function settings() {
         <ThemeOption theme="purple"/> 
         <ThemeOption theme="red"/>
         <ThemeOption theme="yellow"/> 
+        <ThemeOption theme="pink"/> 
       </div>
       <div><br></br></div>
       
       <Button
-        buttonName={'Reset'}
+        buttonName={'Reset All'}
         func={() => {
           localStorage.clear();
           window.location.reload();
         }}
         />
-
- 
-
-      {/* <ThemeOption/> */}
       
     </div>
   )
