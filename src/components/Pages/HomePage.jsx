@@ -1,37 +1,52 @@
-import React from 'react'
+import React, { useState } from 'react'
 import SearchBar from '../UI/SearchBar'
 import WeatherDisplay from '../UI/WeatherDisplay'
 import useWeather from '../WeatherInfo';
+import Button from '../UI/Button';
+
+// import saveCity from '../saveCity'
 
 
-export default function HomePage( ) {
-  const { weatherData, search, inputRef, loading } = useWeather();
+export default function HomePage() {
+  const { inputRef } = useWeather();
+  // const [loading, setLoading] = useState(false)
+  const [city, setCity] = useState();
 
-  // const [searchQyery, setSearchQuery] = useState(null)
+
+  console.log("render", city)
 
   return (
     <div className='weather'>
 
       <SearchBar
           inputRef={inputRef}
-          search={search}
+          // search={search}
+          setCity={setCity}
+          
       />
 
-      {loading && <p className='loading' >. ݁₊ ⊹ . ݁˖ . ݁Loading. ݁₊ ⊹ . ݁˖ . ݁</p>}
+      {/* {loading && <p className='loading' >. ݁₊ ⊹ . ݁˖ . ݁Loading. ݁₊ ⊹ . ݁˖ . ݁</p>} */}
       {/* {error && <p>Error: {error}</p>} */}
 
-      {weatherData && (
+      {city &&
+      (<>
       <WeatherDisplay 
-          temperature={weatherData.temperature}
-          location={weatherData.location}
-          humidity={weatherData.humidity}
-          windSpeed={weatherData.windSpeed}
-          icons = {weatherData.icons}
-      />
-      )}
+          name={city}
+          key={city}
+          // weatherData={weatherData}
+          // setWeatherData={setWeatherData}
+          // setLoading={setLoading}
+          // loading={loading}
+      /> 
 
+      {/* <Button
+        buttonName={'Save'}
+        func={() => {saveCity(city)}}
+        /> */}
 
-    
+      </>)
+      }
+
     </div>
 
   )

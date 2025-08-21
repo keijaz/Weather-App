@@ -163,7 +163,8 @@
   justify-content: center;
   position: relative; /* Needed for pseudo-element */
   overflow: hidden; /* Ensures rounded corners work */
-
+  flex-wrap: wrap;
+  margin: 30px;
 }
 
 .weather::before {
@@ -285,7 +286,8 @@ margin-top: 10px;
   transition: all 0.3s ease;
   background: var(--primary-gradient-light);
   color: var(--primary-white);;
-  box-shadow: 7px 7px 20px 5px rgba(0, 0, 0, 0.3);
+  /* box-shadow: 7px 7px 20px 5px rgba(0, 0, 0, 0.3); */
+  /* box-shadow: 7px 7px 20px 2px rgba(0, 0, 0, 0.2); */
   margin-top: 20px;
   /* align-self: center; */
 }
@@ -293,7 +295,8 @@ margin-top: 10px;
 .button:hover {
   /* Hover Effects */
   transform: translateY(-2px);
-  box-shadow: 7px 7px 20px 5px rgba(0, 0, 0, 0.3);
+  /* box-shadow: 7px 7px 20px 5px rgba(0, 0, 0, 0.3); */
+  box-shadow: 7px 7px 20px 2px rgba(0, 0, 0, 0.2);
   background: var(--primary-white);
   color: var(--primary-gradient-dark);
 }

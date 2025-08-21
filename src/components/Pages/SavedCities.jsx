@@ -1,48 +1,42 @@
-import SaveButton from '../UI/Button';
-import SearchBar from '../UI/SearchBar';
+import { useEffect, useState } from 'react';
 import WeatherDisplay from '../UI/WeatherDisplay'
-import savedWeather from '../SavedWeather';
+import Button from '../UI/Button';
 
 export default function SavedCities() {
-  const { weatherData, error, search, inputRef, loading } = savedWeather();
-  return (
-<>
- {/* <div className='saved-city'>Saved City</div> */}
-    <div className='weather'>
 
-      {/* <div className='saved-city'>Saved City</div> */}
+  const [cities, setCities] = useState([])
 
-      <SearchBar
-          inputRef={inputRef}
-          search={search}
-      />
+  useEffect(()=> {
+    const savedCities = JSON.parse(localStorage.getItem('savedCities')) || []
+    setCities(savedCities)
+  }, [])
 
-      {loading && <p className='loading' >. ݁₊ ⊹ . ݁˖ . ݁Loading. ݁₊ ⊹ . ݁˖ . ݁</p>}
-
-
-      {weatherData && (
-        <>
-          <WeatherDisplay 
-            temperature={weatherData.temperature}
-            location={weatherData.location}
-            humidity={weatherData.humidity}
-            windSpeed={weatherData.windSpeed}
-            icons={weatherData.icons}
-          />
-          
-          {/* <SaveButton
-          buttonName={'Save'}
-          func={null}
-          /> */}
-
-        </>
-      )}
-
-      
+  function removeCity(city) {
+    const cityToRemove = city.trim()
+    const savedCities = JSON.parse(localStorage.getItem('savedCities')) || []
     
-    </div>
+    const updatedCities = savedCities.filter(
+      city => city.toLowerCase() !== cityToRemove.toLowerCase() )
+    localStorage.setItem('savedCities', JSON.stringify(updatedCities))
+    window.location.reload()
+  }
 
+  if (cities.length === 0) {return <div className='saved-city'>No saved cities</div>}
+
+  return (
+    <>
+      <div className='saved-city'>Saved Cities</div>
+
+      {cities?.map((city)=> (
+        <div className='weather'>
+          <WeatherDisplay name={city} />
+          <Button
+                  buttonName={'Remove'}
+                  func={() => {removeCity(city)}}
+                  />
+        </div>
+      ))
+      }
     </>
-
   )
 }
