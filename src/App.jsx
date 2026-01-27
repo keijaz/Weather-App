@@ -4,7 +4,7 @@ import Navbar from './components/Navbar/Navbar'
 import SavedCities from './components/Pages/SavedCities';
 import SettingsPage from './components/Pages/SettingsPage';
 import HomePage from './components/Pages/HomePage';
-import { useTheme } from './components/CustomHooks/useTheme';
+import { useTheme } from './components/Functions/useTheme';
 
 const App = () => {
   useTheme()
@@ -16,7 +16,6 @@ const App = () => {
       <Route path="/saved" element={<SavedCities />} />
       <Route path="/settings" element={<SettingsPage />} />
     </Routes>
-
     </div>
    
   )

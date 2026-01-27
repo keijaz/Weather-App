@@ -10,7 +10,7 @@ export default function HomePage() {
     if (inputRef.current) inputRef.current.focus(); 
   }, []);
 
-  console.log("render", city)
+  // console.log("render", city)
 
   return (
     <div className='weather'>
@@ -20,7 +20,6 @@ export default function HomePage() {
           setCity={setCity}
           
       />
-
 
       {city &&
       (<WeatherDisplay 

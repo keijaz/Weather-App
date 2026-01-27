@@ -4,7 +4,7 @@ import humidity_icon from '../../assets/humidity.png'
 import clear_icon from '../../assets/clear.png'
 import { allIcons } from './allIcons';
 import { useLocation } from 'react-router-dom';
-import saveCity from '../CustomHooks/saveCity'
+import saveCity from '../Functions/saveCity'
 import Button from './Button';
 
 export default function WeatherDisplay({name}) {
@@ -20,7 +20,7 @@ export default function WeatherDisplay({name}) {
         setWeatherData(null);
         return;
       }
-      setLoading(true)
+      setLoading(true);
       try {
         const url = `https://api.openweathermap.org/data/2.5/weather?q=${name}&units=metric&appid=${import.meta.env.VITE_APP_ID}`
         const response = await fetch(url);
@@ -50,7 +50,6 @@ export default function WeatherDisplay({name}) {
   
   if (loading) {return <p className='loading' >. ݁₊ ⊹ . ݁˖ . ݁Loading. ݁₊ ⊹ . ݁˖ . ݁</p>}
   if (!weatherData) return null;
-
 
   return (
     <>

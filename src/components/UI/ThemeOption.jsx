@@ -1,4 +1,4 @@
-import { useTheme } from '../CustomHooks/useTheme';
+import { useTheme } from '../Functions/useTheme';
 
 export default function ThemeOption({ theme }) {
   const { setTheme } = useTheme();

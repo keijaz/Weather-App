@@ -3,7 +3,7 @@ export default function saveCity(city) {
 
   if (city && city.trim()) {
         const newCity = city.trim();
-        
+         
         // Seeing if already exists
         const savedCities = JSON.parse(localStorage.getItem('savedCities')) || [];
         

@@ -8,9 +8,7 @@ export default function Navbar() {
             <li> <NavLink to='/'>⌂</NavLink> </li>
             <li> <NavLink to='/saved'>✰</NavLink> </li>
             <li> <NavLink to='/settings'>⋮</NavLink>  </li>  
-
         </ul>
       </nav>
   )
-}
-  
+} 

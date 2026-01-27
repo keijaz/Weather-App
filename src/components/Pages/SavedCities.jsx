@@ -4,8 +4,6 @@ import Button from '../UI/Button';
 
 export default function SavedCities() {
 
-
-
   const [cities, setCities] = useState([])
 
   useEffect(()=> {
@@ -17,7 +15,9 @@ export default function SavedCities() {
     const cityToRemove = city.trim()
     const savedCities = JSON.parse(localStorage.getItem('savedCities')) || []
     const updatedCities = savedCities.filter(
-      city => city.toLowerCase() !== cityToRemove.toLowerCase() )
+      city => city.toLowerCase() !== cityToRemove.toLowerCase() 
+    )
+      
     localStorage.setItem('savedCities', JSON.stringify(updatedCities))
     window.location.reload()
 
