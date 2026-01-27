@@ -1,31 +1,41 @@
-🌤️ Weather App
+# 🌤️ Weather App
+
 A modern weather application built with React that provides real-time forecasts, location-based weather data, and customizable themes.
 
-<div align="center"> <img src="demo/main-preview.png" width="800" alt="Weather App Main Preview"> <br> <a href="#features">✨ Features</a> • <a href="#screenshots">📸 Screenshots</a> • <a href="#installation">🚀 Installation</a> • <a href="#usage">📖 Usage</a> </div>
-📸 Screenshots
-🏠 Homepage - Search for Cities
-https://demo/search1.png
-Search for any city worldwide with real-time weather updates
+<div align="center">
+  <img src="./demo/search1.png" width="800" alt="Weather App Main Preview">
+  <br>
+  <a href="#features">✨ Features</a> •
+  <a href="#screenshots">📸 Screenshots</a> •
+</div>
 
-💾 Saved Cities
-https://demo/saved1.png
-Quickly access your favorite cities with saved locations feature
+<br>
 
-⚙️ Settings & Theme Customization
-https://demo/settings.png
-Customize app appearance with theme colors and reset options
+## 📸 Screenshots
 
-✨ Features
-🌦️ Real-time Weather Data - Get current conditions and forecasts
+### **🔍 Search Interface**
+| Search View 1 | Search View 2 |
+|--------------|--------------|
+| ![Search 1](./demo/search1.png) | ![Search 2](./demo/search2.png) |
 
-📍 Location-based Forecasts - Automatic location detection
+### **💾 Saved Cities**
+| Saved Cities 1 | Saved Cities 2 |
+|---------------|---------------|
+| ![Saved 1](./demo/saved1.png) | ![Saved 2](./demo/saved2.png) |
 
-📱 Responsive Design - Works perfectly on mobile, tablet, and desktop
+### **⚙️ Settings**
+![Settings Panel](./demo/settings.png)
+*Customize theme colors and app preferences*
 
-🔍 Search by City Name - Find weather for any city worldwide
+---
 
-💾 Save Cities - Create a list of your favorite locations
+## ✨ Features
 
-🎨 Change App Theme Colors - Customize the app's appearance
+- **Real-time Weather Data** - Current conditions and forecasts
+- **Location-based Forecasts** - Automatic location detection
+- **Responsive Design** - Mobile, tablet, and desktop compatible
+- **Search by City Name** - Find weather for any city
+- **Save Cities** - Favorite locations list
+- **Theme Customization** - Change app colors
+- **Reset Settings** - Restore default preferences
 
-🔄 Reset App Settings - Easily restore default preferences
