@@ -5,8 +5,6 @@ A modern weather application built with React that provides real-time forecasts,
 <div align="center">
   <img src="./demo/search1.png" width="800" alt="Weather App Main Preview">
   <br>
-  <a href="#features">✨ Features</a> •
-  <a href="#screenshots">📸 Screenshots</a> •
 </div>
 
 <br>
