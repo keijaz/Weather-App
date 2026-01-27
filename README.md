@@ -14,14 +14,14 @@ A modern weather application built with React that provides real-time forecasts,
 ## 📸 Screenshots
 
 ### **🔍 Search Interface**
- Search View 1  Search View 2 
-
- ![Search 1](./demo/search1.png)  ![Search 2](./demo/search2.png) 
+| Search View 1 | Search View 2 |
+|--------------|--------------|
+| ![Search 1](./demo/search1.png) | ![Search 2](./demo/search2.png) |
 
 ### **💾 Saved Cities**
- Saved Cities 1 | Saved Cities 2 
-
- ![Saved 1](./demo/saved1.png)  ![Saved 2](./demo/saved2.png) 
+| Saved Cities 1 | Saved Cities 2 |
+|---------------|---------------|
+| ![Saved 1](./demo/saved1.png) | ![Saved 2](./demo/saved2.png) |
 
 ### **⚙️ Settings**
 ![Settings Panel](./demo/settings.png)
