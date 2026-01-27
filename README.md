@@ -1,12 +1,31 @@
-# React + Vite
+🌤️ Weather App
+A modern weather application built with React that provides real-time forecasts, location-based weather data, and customizable themes.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<div align="center"> <img src="demo/main-preview.png" width="800" alt="Weather App Main Preview"> <br> <a href="#features">✨ Features</a> • <a href="#screenshots">📸 Screenshots</a> • <a href="#installation">🚀 Installation</a> • <a href="#usage">📖 Usage</a> </div>
+📸 Screenshots
+🏠 Homepage - Search for Cities
+https://demo/search1.png
+Search for any city worldwide with real-time weather updates
 
-Currently, two official plugins are available:
+💾 Saved Cities
+https://demo/saved1.png
+Quickly access your favorite cities with saved locations feature
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+⚙️ Settings & Theme Customization
+https://demo/settings.png
+Customize app appearance with theme colors and reset options
 
-## Expanding the ESLint configuration
+✨ Features
+🌦️ Real-time Weather Data - Get current conditions and forecasts
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+📍 Location-based Forecasts - Automatic location detection
+
+📱 Responsive Design - Works perfectly on mobile, tablet, and desktop
+
+🔍 Search by City Name - Find weather for any city worldwide
+
+💾 Save Cities - Create a list of your favorite locations
+
+🎨 Change App Theme Colors - Customize the app's appearance
+
+🔄 Reset App Settings - Easily restore default preferences
