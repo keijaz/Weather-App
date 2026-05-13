@@ -30,7 +30,6 @@ A modern weather application built with React that provides real-time forecasts,
 ## ✨ Features
 
 - **Real-time Weather Data** - Current conditions and forecasts
-- **Location-based Forecasts** - Automatic location detection
 - **Responsive Design** - Mobile, tablet, and desktop compatible
 - **Search by City Name** - Find weather for any city
 - **Save Cities** - Favorite locations list
