@@ -25,6 +25,9 @@ A modern weather application built with React that provides real-time forecasts,
 ![Settings Panel](./demo/settings.png)
 *Customize theme colors and app preferences*
 
+## 🎥 Demo Video
+> **Direct Link:** [Watch on YouTube](https://youtu.be/uMgeiXJEJe0)
+
 ---
 
 ## ✨ Features
